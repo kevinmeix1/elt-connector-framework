@@ -1,0 +1,16 @@
+{
+  "stream": "customers",
+  "cursor_field": "updated_at",
+  "primary_key": ["customer_id"],
+  "freshness_field": "updated_at",
+  "allowed_schema_drift": ["marketing_opt_in"],
+  "required_fields": {
+    "customer_id": "str",
+    "email": "str",
+    "segment": "str",
+    "updated_at": "str"
+  },
+  "quality": {
+    "not_null_fields": ["customer_id", "email", "segment", "updated_at"]
+  }
+}
